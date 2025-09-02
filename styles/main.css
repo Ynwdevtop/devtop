@@ -1,0 +1,298 @@
+/* Tipografía elegante y futurista */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Quicksand:wght@400;600&display=swap');
+
+:root {
+  --rosa-neon: #ff7eb9;
+  --rosa-suave: #fbeff4;
+  --rosa-oscuro: #b97a8d;
+  --blanco: #fff;
+  --gris-futuro: #23243a;
+  --azul-neon: #7afcff;
+  --violeta-neon: #b388ff;
+  --borde: 2px solid var(--rosa-neon);
+  --sombra: 0 8px 32px rgba(255, 126, 185, 0.15);
+}
+
+body {
+  background: linear-gradient(135deg, var(--gris-futuro) 0%, #3a3456 100%);
+  font-family: 'Quicksand', Arial, sans-serif;
+  color: var(--rosa-neon);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+header {
+  background: rgba(35,36,58,0.92);
+  border-bottom: var(--borde);
+  box-shadow: var(--sombra);
+  padding: 2.5rem 0 1.2rem 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(6px);
+}
+
+header img.logo {
+  width: 90px;
+  margin-bottom: 0.5rem;
+  filter: drop-shadow(0 0 16px var(--rosa-neon));
+}
+
+header h1 {
+  font-family: 'Orbitron', 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--rosa-neon);
+  margin: 0;
+  letter-spacing: 3px;
+  font-weight: 700;
+  text-shadow: 0 2px 16px var(--azul-neon), 0 0 2px #fff;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: var(--azul-neon);
+  text-decoration: none;
+  margin: 0 1.1rem;
+  font-weight: 600;
+  font-size: 1.08rem;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: border 0.2s, color 0.2s;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--rosa-neon);
+  border-bottom: 2px solid var(--rosa-neon);
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.2rem;
+  padding: 3rem 1rem 2rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.peinado-card {
+  background: linear-gradient(135deg, #2d2e4a 60%, #3a3456 100%);
+  border-radius: 28px 8px 28px 8px;
+  box-shadow: 0 8px 32px rgba(255, 126, 185, 0.13), 0 0 0 2px var(--rosa-neon);
+  border: none;
+  padding: 1.7rem 1.2rem 1.2rem 1.2rem;
+  text-align: center;
+  transition: transform 0.18s, box-shadow 0.18s;
+  position: relative;
+  overflow: hidden;
+}
+
+.peinado-card::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, var(--rosa-neon) 0%, transparent 70%);
+  opacity: 0.22;
+  z-index: 0;
+}
+
+.peinado-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 16px 48px var(--rosa-neon), 0 0 0 2px var(--azul-neon);
+}
+
+.peinado-card img {
+  width: 100%;
+  max-width: 210px;
+  border-radius: 18px 4px 18px 4px;
+  border: 2px solid var(--azul-neon);
+  margin-bottom: 1.1rem;
+  box-shadow: 0 2px 24px var(--violeta-neon);
+  background: var(--rosa-suave);
+}
+
+.peinado-card h2 {
+  font-family: 'Orbitron', 'Playfair Display', serif;
+  color: var(--rosa-neon);
+  font-size: 1.3rem;
+  margin: 0.5rem 0 0.3rem 0;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-shadow: 0 1px 8px var(--azul-neon);
+}
+
+.peinado-card p {
+  color: #ffe3f1;
+  font-size: 1rem;
+  margin-bottom: 0.7rem;
+  line-height: 1.5;
+}
+
+.peinado-card .precio {
+  font-weight: bold;
+  color: var(--azul-neon);
+  font-size: 1.08rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 8px var(--rosa-neon);
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(90deg, var(--rosa-neon), var(--azul-neon));
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  box-shadow: 0 2px 16px var(--rosa-neon);
+  cursor: pointer;
+  margin: 2rem auto 1rem auto;
+  transition: background 0.18s, transform 0.18s;
+  text-decoration: none;
+  gap: 0.7rem;
+  outline: none;
+  text-shadow: 0 1px 8px var(--azul-neon);
+}
+
+.whatsapp-btn:hover, .whatsapp-btn:focus {
+  background: linear-gradient(90deg, var(--azul-neon), var(--rosa-neon));
+  color: var(--gris-futuro);
+  transform: scale(1.06);
+}
+
+.whatsapp-btn svg {
+  width: 1.3em;
+  height: 1.3em;
+  fill: currentColor;
+}
+
+.direccion {
+  background: rgba(255,255,255,0.06);
+  border-left: 4px solid var(--rosa-neon);
+  border-radius: 0 18px 18px 0;
+  padding: 1.2rem 1.5rem;
+  margin: 2rem auto 2rem auto;
+  max-width: 500px;
+  color: var(--azul-neon);
+  font-size: 1.08rem;
+  font-family: 'Quicksand', Arial, sans-serif;
+  box-shadow: 0 2px 18px var(--rosa-neon);
+  backdrop-filter: blur(2px);
+}
+
+footer {
+  background: rgba(35,36,58,0.92);
+  border-top: var(--borde);
+  text-align: center;
+  padding: 1.5rem 0 1rem 0;
+  color: var(--rosa-neon);
+  font-size: 1rem;
+  font-family: 'Quicksand', Arial, sans-serif;
+  margin-top: 3rem;
+  box-shadow: 0 -2px 12px var(--rosa-neon);
+  letter-spacing: 1px;
+}
+
+footer a {
+  color: var(--azul-neon);
+  margin: 0 0.5rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: var(--rosa-neon);
+}
+
+.peinados-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+  align-items: start;
+}
+
+.peinado img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 18px 4px 18px 4px;
+  border: 2px solid var(--azul-neon);
+  box-shadow: 0 2px 14px var(--violeta-neon);
+  background: var(--rosa-suave);
+  transition: transform 0.2s;
+}
+
+.peinado img:hover {
+  transform: scale(1.07);
+}
+
+.peinado p {
+  margin-top: 0.7rem;
+  color: var(--rosa-neon);
+  font-weight: 600;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.peinado-detalle-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 18px 4px 18px 4px;
+  border: 2px solid var(--azul-neon);
+  box-shadow: 0 2px 14px var(--violeta-neon);
+  background: var(--rosa-suave);
+  display: block;
+  margin: 2rem auto 1rem auto;
+}
+
+.btn-volver {
+  margin: 2rem auto 0 auto;
+  display: block;
+  background: linear-gradient(90deg, var(--azul-neon), var(--rosa-neon));
+  color: var(--gris-futuro);
+  border: none;
+  border-radius: 20px;
+  padding: 0.6rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 10px var(--rosa-neon);
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+}
+
+.btn-volver:hover {
+  background: linear-gradient(90deg, var(--rosa-neon), var(--azul-neon));
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+  .catalogo {
+    grid-template-columns: 1fr;
+    padding: 2rem 0.5rem;
+  }
+  .direccion {
+    padding: 1rem 0.7rem;
+    font-size: 1rem;
+  }
+  .peinado-card img {
+    max-width: 100%;
+  }
+}
